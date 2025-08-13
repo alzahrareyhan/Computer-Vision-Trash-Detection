@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Vision Trash Detection</title>
+    <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}">
+    <style>
+        body {
+            font-family:"Times New Roman", Times, serif;
+            text-align: center;
+            margin: 0px;
+            background-color: #ffffff;
+        }
+        h1 {
+            color: rgb(49, 44, 44);
+        }
+        img {
+            width: 100%;
+            max-width: 800px;  
+            border: px solid #ffffff;
+            margin-top: 0px;
+            border-radius: 8px;
+            box-shadow:  4px 8px rgba(238, 235, 235, 0.1);
+        }
+        h3 {
+            color: #333;
+            margin-top: 14px;
+        }
+        footer {
+            margin-top: 10px;
+            padding: 6px;
+            background-color: #000000be;
+            color: #fff;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        .logo {
+            width: 60px; /* Sesuaikan ukuran logo */
+            height: 80px; /* Sesuaikan ukuran logo */
+            margin-top: 30px;
+        }
+        .olog {
+            width: 60px; /* Sesuaikan ukuran logo */
+            height: 40px; /* Sesuaikan ukuran logo */
+            position: relative;
+            top: -16px;
+        }
+    </style>
+</head>
+<body>
+    <img src="https://aditif.id/w/wp-content/uploads/2022/11/datains-LOGO.png" alt="Logo" class="olog">
+    <img src="https://unnes.ac.id/lppm/wp-content/uploads/sites/16/2015/08/Logo-Transparan-Warna-1.png" alt="Logo" class="logo">
+   
+    <h1>Trash Detection System</h1>
+    <img src="{{ video_feed }}" alt="Video Feed">
+    
+
+    <footer>
+        &copy; 2024 Trash Detection by Reyhan Nandita Al Zahra. All rights reserved.
+    </footer>
+</body>
+</html>
